@@ -1,0 +1,30 @@
+GET http://localhost:8080/api/inventory?skuCode=iphone_13&skuCode=iphone_14
+Accept: application/json
+
+###
+POST http://localhost:8080/api/order
+Content-Type: application/json
+
+{
+  "orderLineItemsDtoList": [
+    {
+      "skuCode": "iphone_13",
+      "price": 13000,
+      "quantity": 2
+    }
+  ]
+}
+
+###
+GET http://localhost:8080/api/product
+Accept: application/json
+
+###
+POST http://localhost:8080/api/product
+Content-Type: application/json
+
+{
+  "name" : "Iphone 13",
+  "description" : " iphone 13",
+  "price" : 1200000
+}
